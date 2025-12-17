@@ -1,4 +1,10 @@
 Privacy Policy for Xem tử vi
+Cho các ứng dụng. 
+Lịch Âm 2026 - Lịch Vạn Niên
+12 Cung Hoàng Đạo Tình Yêu
+Thần số học luận giải chi tiết
+Tử vi 2025 - Tử vi 12 con giáp
+ 
 
 At  Xem tử vi, we value your privacy and are committed to protecting your data. This Privacy Policy outlines how we handle your information when you use our app, [ 
 1. Information Collection and Usage
